@@ -1,3 +1,4 @@
 # Cars-responsive-web-site
 
-In this project I'm demonstrated responsive technology and made a site design and dynamicly concept.
+A responsive PHP car showcase website featuring vehicle recommendations, an image gallery, and a company information page. 
+The project demonstrates server-side page routing, reusable templates, responsive layouts, and a JavaScript modal.
